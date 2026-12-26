@@ -4,6 +4,10 @@
 
 <remote name="hub" fetch="https://github.com" />
         
+  <!-- Include the Merlin remosaic stream fix in the camera service. -->
+  <remove-project path="frameworks/av" />
+  <project path="frameworks/av" name="MrShockWAVEog/frameworks_av" remote="hub" revision="mt6768-17" />
+
   <!-- Device Trees -->
   <project path="device/xiaomi/merlinx" name="MrShockWAVEog/android_device_xiaomi_merlinx.git" remote="hub" revision="evox"  />
   <project path="device/xiaomi/lancelot" name="MrShockWAVEog/android_device_xiaomi_lancelot.git" remote="hub" revision="evox"  />
