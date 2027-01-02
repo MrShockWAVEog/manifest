@@ -13,7 +13,7 @@
   <project path="device/xiaomi/lancelot" name="MrShockWAVEog/android_device_xiaomi_lancelot.git" remote="hub" revision="los"  />
 
   <!-- Common Device Tree -->
-  <project path="device/xiaomi/mt6768-common" name="MrShockWAVEog/android_device_xiaomi_mt6768-common.git" remote="hub" revision="los"  />
+  <project path="device/xiaomi/mt6768-common" name="MrShockWAVEog/android_device_xiaomi_mt6768-common.git" remote="hub" revision="17.0"  />
   
   <!-- Kernel Trees-->
   <project path="kernel/xiaomi/mt6768" name="MrShockWAVEog/shockwave_kernel_xiaomi_mt6768.git" remote="hub" revision="17.0" />
